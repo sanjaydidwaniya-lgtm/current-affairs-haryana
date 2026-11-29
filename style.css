@@ -113,3 +113,11 @@ footer{text-align:center;padding:28px;color:#5a6479;font-size:14px}
 .full .akey td{text-align:center;white-space:nowrap}
 .full ol.qr li{margin:6px 0}
 .buy-mid{margin:22px 0}
+
+.langbtn{display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:8px 16px;border:1.5px solid rgba(255,255,255,.85);border-radius:999px;background:rgba(255,255,255,.16);color:#fff;font:600 14px/1 inherit;font-family:inherit;cursor:pointer;backdrop-filter:blur(4px)}
+.langbtn:hover,.langbtn:focus-visible{background:rgba(255,255,255,.3);outline:2px solid #fff;outline-offset:2px}
+.langbtn svg{width:18px;height:18px}
+.langnote{display:none;margin-top:10px;font-size:13px;opacity:.9}
+body.is-en .langnote{display:block}
+body{top:0!important}.skiptranslate iframe,.goog-te-banner-frame{display:none!important}#goog-gt-tt,.goog-te-balloon-frame{display:none!important}.goog-text-highlight{background:none!important;box-shadow:none!important}
+#gt{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
