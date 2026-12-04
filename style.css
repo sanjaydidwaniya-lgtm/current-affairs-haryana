@@ -121,3 +121,5 @@ footer{text-align:center;padding:28px;color:#5a6479;font-size:14px}
 body.is-en .langnote{display:block}
 body{top:0!important}.skiptranslate iframe,.goog-te-banner-frame{display:none!important}#goog-gt-tt,.goog-te-balloon-frame{display:none!important}.goog-text-highlight{background:none!important;box-shadow:none!important}
 #gt{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+
+.card h3.tri,.tri{background:linear-gradient(90deg,#ff9933 0%,#ff9933 34%,#1a237e 36%,#1a237e 64%,#138808 66%,#138808 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:#138808}
