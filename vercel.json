@@ -1,53 +1,58 @@
 {
- "cleanUrls": false,
- "trailingSlash": true,
- "redirects": [
-  {
-   "source": "/haryana-current-affairs-september-2026/",
-   "destination": "/haryana-current-affairs-september-2026-hindi-pdf/",
-   "permanent": true
-  },
-  {
-   "source": "/:path*",
-   "has": [
+  "cleanUrls": false,
+  "trailingSlash": true,
+  "redirects": [
     {
-     "type": "host",
-     "value": "current-affairs-haryana.vercel.app"
+      "source": "/haryana-current-affairs-september-2026/",
+      "destination": "/haryana-current-affairs-september-2026-hindi-pdf/",
+      "permanent": true
+    },
+    {
+      "source": "/en/highest-pea/",
+      "destination": "/en/highest-peak-of-every-indian-state-karoh-peak-haryana/",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "current-affairs-haryana.vercel.app"
+        }
+      ],
+      "destination": "https://www.currentaffairsharyana.in/:path*",
+      "permanent": true
     }
-   ],
-   "destination": "https://www.currentaffairsharyana.in/:path*",
-   "permanent": true
-  }
- ],
- "headers": [
-  {
-   "source": "/(.*)",
-   "headers": [
+  ],
+  "headers": [
     {
-     "key": "Strict-Transport-Security",
-     "value": "max-age=63072000; includeSubDomains; preload"
-    },
-    {
-     "key": "X-Content-Type-Options",
-     "value": "nosniff"
-    },
-    {
-     "key": "X-Frame-Options",
-     "value": "SAMEORIGIN"
-    },
-    {
-     "key": "Referrer-Policy",
-     "value": "strict-origin-when-cross-origin"
-    },
-    {
-     "key": "Permissions-Policy",
-     "value": "camera=(), microphone=(), geolocation=(), payment=()"
-    },
-    {
-     "key": "Content-Security-Policy",
-     "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://pagead2.googlesyndication.com https://*.googlesyndication.com https://www.googletagservices.com https://*.adtrafficquality.google https://www.googletagmanager.com https://translate.google.com https://translate.googleapis.com https://www.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://www.gstatic.com https://translate.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; frame-src https://translate.google.com https://*.googlesyndication.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://*.adtrafficquality.google; connect-src 'self' https://translate.googleapis.com https://translate-pa.googleapis.com https://*.google-analytics.com https://*.googletagmanager.com https://*.google.com https://*.googlesyndication.com https://*.adtrafficquality.google https://*.doubleclick.net; base-uri 'self'; form-action 'self'; object-src 'none'"
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000; includeSubDomains; preload"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=()"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://pagead2.googlesyndication.com https://*.googlesyndication.com https://www.googletagservices.com https://*.adtrafficquality.google https://www.googletagmanager.com https://translate.google.com https://translate.googleapis.com https://www.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://www.gstatic.com https://translate.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; frame-src https://translate.google.com https://*.googlesyndication.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://*.adtrafficquality.google; connect-src 'self' https://translate.googleapis.com https://translate-pa.googleapis.com https://*.google-analytics.com https://*.googletagmanager.com https://*.google.com https://*.googlesyndication.com https://*.adtrafficquality.google https://*.doubleclick.net; base-uri 'self'; form-action 'self'; object-src 'none'"
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }
