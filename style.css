@@ -129,7 +129,7 @@ h1 .newtag{font-size:13px;padding:4px 9px;margin-left:10px}
 
 /* home: three column layout */
 .hero.home{padding:26px 20px 30px}.hero.home h1{margin-bottom:8px}.hero.home p{margin-bottom:14px}
-section.cols-w{max-width:1120px;padding:26px 14px 10px}
+section.cols-w{max-width:1120px;padding:26px 14px 10px}.hero.home~section.w.rv{padding:28px 18px 0}
 .cols{display:grid;grid-template-columns:1fr;gap:22px}
 .col{min-width:0}
 .coln{margin:0 0 4px;padding:10px 14px;border-radius:12px;color:#fff;font-size:clamp(17px,2.2vw,21px);background:#0d1b3d}
