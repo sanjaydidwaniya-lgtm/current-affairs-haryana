@@ -145,3 +145,4 @@ section.cols-w{max-width:1120px;padding:26px 14px 10px}.hero.home~section.w.rv{p
 .colall{display:inline-block;margin-top:12px;font-weight:700;color:#0d1b3d;text-decoration:none;border-bottom:2px solid #ff9933}
 .ftb{margin-bottom:4px}.ftb b{color:#fff;font-size:1.05rem}
 @media(min-width:760px){.cols{grid-template-columns:repeat(3,minmax(0,1fr));gap:0}.col{padding:0 14px}.col+.col{border-left:2px solid #e3e8f2}.col:first-child{padding-left:0}.col:last-child{padding-right:0}}
+.qd{font-size:.55em;font-weight:500;opacity:.7;margin-left:8px;white-space:nowrap}
